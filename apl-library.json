@@ -1,0 +1,20 @@
+{
+  "name": "argon2_cffi",
+  "package": "argon2-cffi",
+  "version": "1.0.0",
+  "title": "مكتبة argon2 للغة APL",
+  "description": "مكتبة argon2 للغة APL. كلمات عربية للغة APL تلف حزمة argon2.",
+  "entry": "argon2_cffi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "argon2-cffi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "argon2_cffi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-argon2_cffi"
+}
